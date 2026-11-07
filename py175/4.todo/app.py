@@ -83,7 +83,7 @@ def create_list():
 @app.route("/lists/new")
 def add_todo_list():
     return render_template('new_list.html')
-
+ 
 @app.route("/lists/<lst_id>")
 @require_list
 def list_items(desired_list, lst_id):

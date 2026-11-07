@@ -1,0 +1,12 @@
+form {
+    display: inline-block;
+}
+#new {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.secret_link {
+    text-decoration: none;
+    color: black
+}

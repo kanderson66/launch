@@ -1,0 +1,46 @@
+{% extends "layout.html" %}
+
+{% block contents %}
+
+<form action="{{ url_for('update_item', item_id=item_id)}}" method="post">
+    <div>
+        <label for="date">Date: </label>
+        <input type="text" name="date"
+            value="{{ date[0] }}, {{ date[1] | remove_0_from_date }}, {{ date[2] | remove_0_from_date }}">
+    </div>
+
+    {% set transaction_options = {
+        "type": ["Income", "Expense"],
+        "account": ["Kurtis", "Andrea", "Nexus"],
+        "category": ["House", "Groc", "Gear", "Accom"]
+        }
+    %}
+
+    {% for label, options in transaction_options.items() %}
+        <div>
+            <label for="{{ label }}">{{ label | capitalize}}: </label>
+            <select name="{{ label }}">
+            {% for option in options %}
+                {% if transaction[label] == option %}
+                    <option value="{{ option }}" selected>{{ option }}</option>
+                {% else %}
+                    <option value="{{ option }}">{{ option }}</option>
+                {% endif %}
+            {% endfor %}
+            </select>
+        </div>
+    {% endfor %}
+
+    {% set text_options = ["amount", "desc"] %}
+    {% for option in text_options %}
+        <div>
+            <label for="{{ option }}">{{ option | capitalize }}: </label>
+            <input type="text" name="{{ option }}" value="{{ transaction[option] }}">
+        </div>
+    {% endfor %}
+
+    <div>
+        <button type="submit">Save</button>
+    </div>
+</form>
+{% endblock %}

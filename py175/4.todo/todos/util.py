@@ -21,7 +21,7 @@ def find_item_from_list(lst, item_id):
     # find the item that matches the id (only 1 match possible, so 'next' works)
     item = next((item for item in lst if item['id'] == item_id), None)
     return item
-
+ 
 def remove_item_by_id(lst, item_id):
     for idx, item in enumerate(lst['todos']):
         if item['id'] == item_id:

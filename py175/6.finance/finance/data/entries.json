@@ -1,0 +1,100 @@
+{
+    "2026": {
+        "01": {
+            "04": {
+                "6cf74346-a34e-439c-8bd4-54cb42dce81f": {
+                    "type": "Income",
+                    "account": "Kurtis",
+                    "category": "House",
+                    "amount": "45",
+                    "desc": ""
+                }
+            }
+        },
+        "02": {
+            "07": {
+                "dfcad4c5-1829-4bbb-a3e5-9f5b47ed38cd": {
+                    "type": "Income",
+                    "account": "Nexus",
+                    "category": "Groc",
+                    "amount": "999",
+                    "desc": ""
+                }
+            }
+        },
+        "07": {
+            "04": {
+                "e1473043-9eb1-4103-8fbd-bcde9266c370": {
+                    "type": "Income",
+                    "account": "Kurtis",
+                    "category": "House",
+                    "amount": "43",
+                    "desc": "8 to 7"
+                }
+            }
+        },
+        "08": {
+            "03": {
+                "f9dd377f-d727-4a77-8e27-e1f7a98b71ec": {
+                    "type": "Income",
+                    "account": "Nexus",
+                    "category": "House",
+                    "amount": "70",
+                    "desc": "9 to 8"
+                }
+            },
+            "06": {
+                "635d99d2-eea4-48ad-b788-b6f29ea59cc8": {
+                    "type": "Income",
+                    "account": "Kurtis",
+                    "category": "House",
+                    "amount": "43",
+                    "desc": ""
+                }
+            }
+        },
+        "11": {
+            "03": {
+                "030fef6c-725f-476b-996a-6597ddc79e6a": {
+                    "type": "Income",
+                    "account": "Kurtis",
+                    "category": "House",
+                    "amount": "30",
+                    "desc": "test"
+                },
+                "d916a6f7-3401-4fd2-b848-7948ac3209e8": {
+                    "type": "Expense",
+                    "account": "Kurtis",
+                    "category": "Gear",
+                    "amount": "500",
+                    "desc": "skis"
+                },
+                "27551e14-2975-4999-ae62-2ae1f1ca6ad9": {
+                    "type": "Income",
+                    "account": "Nexus",
+                    "category": "House",
+                    "amount": "60",
+                    "desc": "no 0's"
+                }
+            },
+            "04": {
+                "b4eafce8-76a0-4dda-914d-ce23b4ca8257": {
+                    "type": "Income",
+                    "account": "Kurtis",
+                    "category": "House",
+                    "amount": "20",
+                    "desc": ""
+                }
+            },
+            "06": {
+                "8584dd80-9878-4a51-8472-0358aeb43220": {
+                    "type": "Income",
+                    "account": "Kurtis",
+                    "category": "House",
+                    "amount": "20",
+                    "desc": ""
+                }
+            }
+        }
+    }
+}

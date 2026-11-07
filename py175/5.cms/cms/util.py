@@ -6,3 +6,4 @@ def valid_filename(filename):
     extension = filename.split('.')
     return len(extension) == 2 and extension[1] in EXTENSIONS
 
+ 

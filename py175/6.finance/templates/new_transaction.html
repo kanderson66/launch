@@ -1,0 +1,51 @@
+{% extends "layout.html" %}
+
+{% block contents %}
+<form action="#" method="post">
+    <div>
+        <label for="date">Date: </label>
+        <input type="text" name="date" value="{{ date[0] }}, {{ date[1] | remove_0_from_date }}, {{ date[2] | remove_0_from_date }}">
+        <!-- <input type="text" name="date" placeholder="yyyy, mm, dd"> -->
+    </div>
+
+    <div>
+        <label for="type">Type: </label>
+        <select name="type">
+            <option value="Income">Income</option>
+            <option value="Expense">Expense</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="account">Account: </label>
+        <select name="account">
+            <option value="Kurtis">Kurtis</option>
+            <option value="Andrea">Andrea</option>
+            <option value="Nexus">Nexus</option>
+        </select>
+    </div>
+    
+    <div>
+        <label for="category">Category: </label>
+        <select name="category">
+            <option value="House">House</option>
+            <option value="Groc">Groc</option>
+            <option value="Gear">Gear</option>
+            <option value="Accom">Accom</option>
+        </select>
+    </div>
+    
+    <div>
+        <label for="amount">Amount: </label>
+            <input type="text" name="amount" required>
+    </div>
+        
+    <div>
+        <label for="desc">Desc: </label>
+            <input type="text" name="desc">
+    </div>
+    <div>
+        <button type=""submit>Save</button>
+    </div>
+</form>
+{% endblock %}

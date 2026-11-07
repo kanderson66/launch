@@ -169,8 +169,23 @@ def test_sort_data():
         
     # pp(data)
     data = sort_data(data)
+    # pp(data)
+    return data
+
+def test_random():
+    data = test_sort_data()
+
+    date = ["2026", "09"]
+
+    days = go_to_layer(date)
     pp(data)
+
+    for day, transactions in days.items():
+        print(day)
+        for transaction in transactions.values():
+            print(transaction["Type"], transaction["Amount"])
 
 test_total_dates_and_filters()  # assert
 test_moving_items()           # assert (print is better test)
 test_sort_data()
+test_random()

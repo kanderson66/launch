@@ -1,0 +1,50 @@
+{% extends "layout.html" %}
+
+{% block contents %}
+<table>
+    <tr>
+        <td>
+            <form action="{{ url_for('change_month', date=date, change=-1) }}" method="post">
+                <button type="submit">Prev</button>
+            </form>
+        </td>
+        <td>{{ date[1] | remove_0_from_date }}, {{ date[0] }}</td>
+        <td>
+            <form action="{{ url_for('change_month', date=date, change=1) }}" method="post">
+                <button type="submit">Next</button>
+            </form>
+        </td>
+        <td></td>
+        <td><a class="secret_link" id="new" href="{{ url_for('new_transaction') }}">+</a></td>
+    </tr>
+    <tr>
+        <td>Income</td>
+        <td>Expense</td>
+    </tr>
+    <tr>
+        <td>${{ calc_total(date, ["Income"]) }}</td>
+        <td>${{ calc_total(date, ["Expense"]) }}</td>
+    </tr>
+
+    {% set fields = ["type", "account", "category", "desc", "amount"] %}
+    {% for day, transactions in days.items() %}
+    <tr>
+        <td>{{ day | remove_0_from_date }}</td>
+    </tr>
+        {% for item_id, transaction in transactions.items() %}
+        <tr>
+            {% for field in fields %}
+                <td><a class="secret_link" href="{{ url_for('edit_item', item_id=item_id) }}">{{ transaction[field] }}</a></td>
+            {% endfor %}
+            <td>
+                <form action="{{ url_for('delete_item', item_id=item_id) }}" method="POST">
+                    <button type="submit" onclick="return confirm('Are you sure you want to delete this?');">
+                        Delete
+                    </button> 
+                </form>
+            </td>
+        </tr>
+        {% endfor %}
+    {% endfor %}
+</table>
+{% endblock %}
